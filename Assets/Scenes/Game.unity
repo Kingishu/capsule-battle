@@ -2176,7 +2176,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gunPoint: {fileID: 940787320}
   guns:
-  - {fileID: 5474078291808416345, guid: dfa09432eeddea3409657df0beba593f, type: 3}
+  - {fileID: -2525367062889190529, guid: 920efada7f650dc47a755ffc2b09e3a9, type: 3}
   - {fileID: -2525367062889190529, guid: b859baba2ddf31c429b202518de50406, type: 3}
   - {fileID: -2525367062889190529, guid: cf9908cfb60fadb42858d09fd66e78bd, type: 3}
   - {fileID: -2525367062889190529, guid: 44fd1d825ed01b747b501698a06ffc2d, type: 3}
