@@ -1,0 +1,22 @@
+using Codice.Client.BaseCommands;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEditor;
+using UnityEngine;
+[CustomEditor(typeof(MapGenerator))]
+public class MapEditor : Editor
+{
+    override public void OnInspectorGUI()
+    {
+      
+        MapGenerator map=target as MapGenerator;
+        if (DrawDefaultInspector())
+        {
+            map.GeneratorMap();
+        }
+        if (GUILayout.Button("Generate Map"))
+        {
+            map.GeneratorMap();
+        }
+    }
+}
